@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.6.2]
+
+- Fixed the standalone bundle failing to render with "Cannot read properties of undefined (reading 'center')" by upgrading `react-map-gl` to `^8.1.3`, which supports MapLibre GL JS 6 [#107](https://github.com/aws-geospatial/address-form-sdk-js/pull/107)
+- Upgraded `@vanilla-extract/css` to 1.21.3 to drop a vulnerable `deepmerge` [#101](https://github.com/aws-geospatial/address-form-sdk-js/pull/101)
+- Updated development dependencies, including fixes for Dependabot security alerts [#103](https://github.com/aws-geospatial/address-form-sdk-js/pull/103), [#105](https://github.com/aws-geospatial/address-form-sdk-js/pull/105), [#106](https://github.com/aws-geospatial/address-form-sdk-js/pull/106)
+
 ## [1.6.1]
 
 - Upgraded `maplibre-gl` from 5.x to 6.x (`^6.8.0`) to fix CVE-2026-85061 / GHSA-jrc7-96c5-q579, a critical XSS sanitizer bypass in MapLibre's `DOM.sanitize()`
